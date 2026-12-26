@@ -1,3 +1,71 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# ComfyUI Easy Use: Simple Loaders, Seeds and LoRA Stacks
+
+**A ComfyUI node pack by yolain that shortens common workflows with combined loaders, LoRA stacks and seed control, used in many SECourses presets.**
+
+<a href="https://www.patreon.com/posts/105023709"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="ComfyUI Auto Installer: 1-Click Windows, Linux &amp; Cloud With Presets"></a>
+<a href="https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [yolain/ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use)
+
+ComfyUI-Easy-Use by yolain packs steps that normally need several nodes into one, such as loading a model with its LoRAs or running a sampler with a fixed seed. It grew out of the TinyTerraNodes project.
+
+Many presets in the SECourses ComfyUI installer rely on its seed and LoRA stack nodes, among them the Anima, FLUX 3 Klein, Fibo 2.0 and FastH3 Omni presets. The installer clones this fork, which SECourses checks and syncs with the original.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.youtube.com/vi/nxsCBTcCVp4/maxresdefault.jpg" width="100%" alt="Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows"></a><br><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><b>Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows</b></a><br><a href="https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=oSoD_7dpaog"><img src="https://img.youtube.com/vi/oSoD_7dpaog/maxresdefault.jpg" width="100%" alt="Build a Campaign Image from 3 References in ComfyUI with FLUX 3 Klein"></a><br><a href="https://www.youtube.com/watch?v=oSoD_7dpaog"><b>Build a Campaign Image from 3 References in ComfyUI with FLUX 3 Klein</b></a><br><a href="https://furkangozukara.com/videos/flux-3-klein-edits-real-photos-summer-to-winter-new-label-text-3/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=rnHhXq4a6Es"><img src="https://img.youtube.com/vi/rnHhXq4a6Es/maxresdefault.jpg" width="100%" alt="Stop Regenerating, Start Editing: FLUX 3 Klein Image Edits in ComfyUI"></a><br><a href="https://www.youtube.com/watch?v=rnHhXq4a6Es"><b>Stop Regenerating, Start Editing: FLUX 3 Klein Image Edits in ComfyUI</b></a><br><a href="https://furkangozukara.com/videos/edit-photos-by-typing-what-to-change-flux-3-klein-keeps-everything/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/): ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models.
+- [FLUX 3 Klein ComfyUI and SwarmUI Setup: Files, VRAM, Speed](https://furkangozukara.com/guides/flux-3-klein-comfyui-swarmui-setup/): Run FLUX 3 Klein in ComfyUI or SwarmUI: the right files for 8 to 32 GB, first-test settings, photo edit and layout box steps, and measured GPU timings.
+- [ComfyUI: 1-Click Installer, Presets and Tutorials](https://furkangozukara.com/topics/comfyui/): Our maintained ComfyUI auto installer (Windows, Linux, RunPod, Massed Compute, SimplePod) with Sage Attention, Triton and ready presets, plus every ComfyUI tutorial, update log and preset release.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Install & FLUX 3 Klein: The Complete Beginner Tutorial](https://www.patreon.com/posts/172760666)**: ComfyUI beginner tutorial: install on Windows and learn FLUX 3 Klein with 16 core examples, precise image edits, RTX 5090 tests and launcher tuning. ([guide](https://furkangozukara.com/apps/comfyui-install-flux-3-klein-the-complete-beginner-tutorial/))
+- **[ComfyUI Latest Updates: New Models, Presets and Improvements](https://www.patreon.com/posts/173170104)**: ComfyUI update log with the latest four releases; V144 adds ten presets for Fibo 2.0, MOSS Image Edit and FastH3 Omni, for 106 ready presets in total. ([guide](https://furkangozukara.com/apps/comfyui-latest-updates-new-models-presets-and-improvements/))
+
+## ❓ Questions and answers
+
+**Which presets need ComfyUI-Easy-Use?**
+
+Many of the SECourses presets, for example FLUX 3 Klein, Anima and Fibo 2.0. The [ComfyUI Auto Installer](https://www.patreon.com/posts/105023709) adds the node pack for you.
+
+**What does the easy loraStack node do?**
+
+It holds several LoRAs with their strengths in one node and applies them to the model together.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 ![comfyui-easy-use](https://github.com/user-attachments/assets/9b7a5e44-f5e2-4c27-aed2-d0e6b50c46bb)
 
 <div align="center">
